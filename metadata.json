@@ -1,0 +1,8 @@
+{
+  "name": "EDU LEGENDS – MATH BATTLE ARENA",
+  "description": "Game edukasi MOBA 3D Matematika Kelas 5 SD — Bertarung dengan Ilmu, Menang dengan Strategi!",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
